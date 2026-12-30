@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>배화여고 수업, 행정 자료 모음</title>
+<meta name="description" content="배화여고 선생님들의 AI 활용 수업과 학교 앱을 한곳에서 찾아보는 포털">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2315171c'/><rect x='6' y='6' width='9' height='9' rx='2' fill='%23ff8a70'/><rect x='17' y='6' width='9' height='9' rx='2' fill='%23ffd34d'/><rect x='6' y='17' width='9' height='9' rx='2' fill='%235fd0a5'/><rect x='17' y='17' width='9' height='9' rx='2' fill='%236fa8ff'/></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <div class="top"><b>배화여자고등학교</b><button id="howBtn" class="solid">자료 올리기</button></div>
+  <div class="hero">
+    <div>
+      <h1>배화여고 수업, <br>행정 자료 모음</h1>
+      <p id="count">선생님들이 만든 자료를 한곳에 모았습니다.</p>
+      <form id="searchForm" class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg>
+        <label class="sr" for="q">자료 검색</label>
+        <input id="q" type="search" placeholder="과목, 선생님, 주제로 찾기" autocomplete="off">
+      </form>
+    </div>
+    <div class="picks" id="picks" aria-label="둘러볼 만한 자료"></div>
+  </div>
+</header>
+
+<nav class="bar" aria-label="보기와 필터">
+  <div class="wrap">
+    <div class="tabs" id="tabs">
+      <button data-view="all" aria-pressed="true">전체</button>
+      <button data-view="class" aria-pressed="false">수업</button>
+      <button data-view="admin" aria-pressed="false">행정</button>
+      <button data-view="web" aria-pressed="false">웹앱</button>
+      <button data-view="prompt" aria-pressed="false">프롬프트</button>
+    </div>
+    <div class="selects">
+      <label class="sr" for="fGrade">학년</label><select id="fGrade"><option value="">모든 학년</option><option value="1">1학년</option><option value="2">2학년</option><option value="3">3학년</option></select>
+      <label class="sr" for="fTool">AI 도구</label><select id="fTool"><option value="">모든 AI 도구</option></select>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="chips" id="chips" role="group" aria-label="교과"></div>
+  <p id="status" class="sr" role="status"></p>
+  <div id="list"></div>
+</main>
+
+<footer><div class="wrap">
+  <p>배화여자고등학교 교사학습공동체</p>
+  <p id="checked"></p>
+</div></footer>
+
+<dialog id="detail" aria-labelledby="dTitle"><div id="dBody"></div></dialog>
+
+<dialog id="how" aria-labelledby="howTitle"><button class="close" data-close aria-label="닫기">×</button><div class="pad">
+  <h2 id="howTitle">자료 올리기</h2>
+  <p>구글 드라이브 제출 폴더에 올리면 이 포털에 자동으로 실립니다. 한 시간마다 확인합니다.</p>
+  <ol>
+    <li>제출 폴더 안에 <b>학년_과목_교사명</b> 폴더를 만듭니다. 예: 1학년_수학_홍길동</li>
+    <li>그 안에 <b>1_보고서</b>, <b>2_활동사진</b>, <b>3_결과물</b> 폴더를 만듭니다.</li>
+    <li>결과보고서 양식(hwpx)을 채워 1_보고서에 넣습니다. 주제, 프롬프트, 웹 링크를 여기서 읽어 옵니다.</li>
+    <li>학습지, 수업 슬라이드, 영상, 음원은 3_결과물에 넣습니다. 첫 화면 캡처의 이름에 <b>첫화면</b>을 넣으면 표지가 됩니다.</li>
+  </ol>
+  <p>웹앱 링크만 있다면 선생님들과 공유한 「인공지능 수업자료」 문서에 이름과 주소를 적어 주세요.</p>
+  <p class="note">활동사진, 학생 글, 학생별 피드백, 합의서처럼 학생 정보가 담길 수 있는 파일은 파일 이름으로 걸러 포털에 싣지 않습니다. 학생 이름은 올리기 전에 꼭 가려 주세요.</p>
+  <p><a id="submit" class="solid" hidden target="_blank" rel="noopener">제출 폴더 열기</a></p>
+</div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

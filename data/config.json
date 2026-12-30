@@ -1,0 +1,49 @@
+{
+  "submitUrl": "",
+  "hide": [],
+  "lessons": {
+    "1학년_공통영어2_조혜림": {
+      "cover": "영작.*첫화면"
+    },
+    "2학년_세포와 물질대사_정다영": {
+      "cover": "오티자료"
+    },
+    "2학년_문학과 영상_선소희": {
+      "coverFile": "assets/covers/app-munhak.jpg"
+    }
+  },
+  "linkLabels": {
+    "https://claude.ai/artifact/2vjWmwMYmip3e93fhuWfMA": "문장 순서 배열 연습",
+    "https://claude.ai/artifact/P7e6eYos5GhjpyS4pDJohd": "책방에서 발견한 우리 (웹 전자책)"
+  },
+  "docItems": {
+    "https://script.google.com/macros/s/AKfycbzp9eknU_JLVSwR7qpJKlL56DY7mrOatkIcXEzw2LFOj23jZi5tQyfy78VXocR5RSd0Ug/exec": {
+      "group": "사회",
+      "summary": "스무 살의 첫 자취방에서 월세를 내며 일주일을 살아 보는 활동입니다.",
+      "cover": "assets/covers/app-jachwi.jpg"
+    },
+    "https://script.google.com/macros/s/AKfycbylxkIFOmlc8_xf4KAL5ZykLh_diDly8llTbelEVMc9YRiURoNhe4tV3wvMzOm9Yitq/exec": {
+      "group": "사회",
+      "summary": "조별로 수사대가 되어 사기꾼을 추격하는 활동입니다.",
+      "cover": "assets/covers/app-sagi.jpg"
+    },
+    "https://script.google.com/macros/s/AKfycbyNeMLNIz7WENFxbfyF835kHi9xBhJ9dB5Mn059jgoByxgkOCZ9GINlVqsp9-sC5Z1mfQ/exec": {
+      "group": "사회",
+      "summary": "아르바이트를 구하며 근로계약을 체험하는 게임입니다.",
+      "cover": "assets/covers/app-alba.jpg"
+    },
+    "https://script.google.com/macros/s/AKfycbwROZfS1kS66P-HcrBb3NORgi_knf6J-bobnGR78q98uUaoqu1Y1aU9vatCJHGs0UKOCw/exec": {
+      "group": "사회",
+      "summary": "마을 지도를 살피며 첫 방을 구하고 부동산 계약을 체험합니다.",
+      "cover": "assets/covers/app-bang.jpg"
+    },
+    "https://wetland-guardian.baehwa.workers.dev/phaser/": {
+      "summary": "배화여고 생태 미스터리 게임, 「사라진 울음소리」 편입니다.",
+      "cover": "assets/covers/app-wetland1.jpg"
+    },
+    "https://wetland-guardian-2.baehwa.workers.dev/": {
+      "summary": "습지 지킴이의 두 번째 이야기로, 생태 뮤지컬 게임입니다.",
+      "cover": "assets/covers/app-wetland2.jpg"
+    }
+  }
+}

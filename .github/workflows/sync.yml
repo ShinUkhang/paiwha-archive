@@ -1,0 +1,42 @@
+name: 드라이브 동기화와 배포
+on:
+  schedule:
+    - cron: "17 * * * *"   # 매시 17분
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: archive
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 드라이브에서 새 자료 읽기
+        if: github.event_name != 'push'
+        env:
+          DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+          LINK_DOC_ID: ${{ secrets.LINK_DOC_ID }}
+        run: python3 scripts/sync.py
+      - name: 바뀐 내용 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data assets
+          git diff --cached --quiet || { git commit -m "드라이브 자료 동기화"; git push; }
+      - name: 웹에 올릴 파일 모으기
+        run: |
+          mkdir _site && cp -r index.html style.css app.js robots.txt data assets _site/
+          # 브라우저가 이전 디자인을 기억하지 않도록 버전을 붙인다
+          sed -i "s/style\.css\"/style.css?v=$GITHUB_RUN_ID\"/; s/app\.js\"/app.js?v=$GITHUB_RUN_ID\"/" _site/index.html
+      - if: vars.PAGES_ON == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - if: vars.PAGES_ON == 'true'
+        uses: actions/deploy-pages@v4

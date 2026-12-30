@@ -1,0 +1,20 @@
+[
+  {
+    "id": "app-timetable",
+    "title": "배화 스마트 시간표",
+    "teacher": "신욱항",
+    "group": "행정",
+    "summary": "내 시간표와 반별 시간표, 학사일정, 장소 예약, 결·보강을 한곳에서 확인합니다.",
+    "url": "https://shinukhang.github.io/timetable/",
+    "cover": "assets/covers/app-timetable.jpg"
+  },
+  {
+    "id": "app-auditorium",
+    "title": "배화 강당 예약 어플",
+    "teacher": "신욱항",
+    "group": "행정",
+    "summary": "배화여고·여중·여대·유치원이 함께 쓰는 강당의 일정을 보고 예약을 신청합니다.",
+    "url": "https://paiwha-auditorium.vercel.app/",
+    "cover": "assets/covers/app-auditorium.jpg"
+  }
+]
