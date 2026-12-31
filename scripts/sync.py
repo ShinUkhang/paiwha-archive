@@ -226,7 +226,7 @@ def read_link_doc(old, today):
     out = []
     for u, item in kept.items():
         extra = CONFIG.get("docItems", {}).get(u, {})
-        out.append({**item, "group": extra.get("group", "수업 웹앱"), "summary": extra.get("summary", ""), "cover": extra.get("cover", "")})
+        out.append({**item, "group": extra.get("group", "수업 웹앱"), "subject": extra.get("subject", ""), "summary": extra.get("summary", ""), "cover": extra.get("cover", "")})
     print(f"문서 링크 {len(out)}건")
     return out
 

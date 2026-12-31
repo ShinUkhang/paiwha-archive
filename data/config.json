@@ -39,11 +39,15 @@
     },
     "https://wetland-guardian.baehwa.workers.dev/phaser/": {
       "summary": "배화여고 생태 미스터리 게임, 「사라진 울음소리」 편입니다.",
-      "cover": "assets/covers/app-wetland1.jpg"
+      "cover": "assets/covers/app-wetland1.jpg",
+      "group": "과학",
+      "subject": "생명과학"
     },
     "https://wetland-guardian-2.baehwa.workers.dev/": {
       "summary": "습지 지킴이의 두 번째 이야기로, 생태 뮤지컬 게임입니다.",
-      "cover": "assets/covers/app-wetland2.jpg"
+      "cover": "assets/covers/app-wetland2.jpg",
+      "group": "과학",
+      "subject": "생명과학"
     }
   }
 }
