@@ -25,5 +25,16 @@
     "summary": "배화여고·여중·여대·유치원이 함께 쓰는 강당의 일정을 보고 예약을 신청합니다.",
     "url": "https://paiwha-auditorium.vercel.app/",
     "cover": "assets/covers/app-auditorium.jpg"
+  },
+  {
+    "id": "app-wetland-promo",
+    "title": "습지 지킴이 1 & 2 홍보 영상",
+    "teacher": "임진삼",
+    "doc": true,
+    "group": "과학",
+    "subject": "생명과학",
+    "summary": "수업 전에 틀어 주는 1분 게임 소개입니다. 끝 화면의 QR이나 단추로 게임을 엽니다.",
+    "url": "https://shinukhang.github.io/paiwha-archive/files/wetland-promo.html",
+    "cover": "assets/covers/app-wetland-promo.jpg"
   }
 ]

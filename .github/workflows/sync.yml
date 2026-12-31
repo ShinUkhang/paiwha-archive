@@ -31,7 +31,7 @@ jobs:
           git diff --cached --quiet || { git commit -m "드라이브 자료 동기화"; git push; }
       - name: 웹에 올릴 파일 모으기
         run: |
-          mkdir _site && cp -r index.html style.css app.js robots.txt data assets _site/
+          mkdir _site && cp -r index.html style.css app.js robots.txt data assets files _site/
           # 브라우저가 이전 디자인을 기억하지 않도록 버전을 붙인다
           sed -i "s/style\.css\"/style.css?v=$GITHUB_RUN_ID\"/; s/app\.js\"/app.js?v=$GITHUB_RUN_ID\"/" _site/index.html
       - if: vars.PAGES_ON == 'true'

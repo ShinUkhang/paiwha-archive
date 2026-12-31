@@ -48,6 +48,12 @@
       "cover": "assets/covers/app-wetland2.jpg",
       "group": "과학",
       "subject": "생명과학"
+    },
+    "https://paiwha-library.pages.dev/": {
+      "group": "특강·프로젝트",
+      "subject": "도서관",
+      "summary": "별명과 아바타로 들어가 책모임에 참여하고 독서 기록을 남기는 3D 온라인 도서관입니다.",
+      "cover": "assets/covers/app-library.jpg"
     }
   }
 }
