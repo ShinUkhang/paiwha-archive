@@ -11,7 +11,7 @@ const safe = u => /^https:\/\//.test(u) ? u : '#';
 const ext = (label, url) => el('a', { href: safe(url), target: '_blank', rel: 'noopener', textContent: label });
 const first = t => (t || '').split('\n')[0];
 const who = x => x.doc ? [x.subject || '수업 웹앱', x.teacher && `${x.teacher} 선생님`].filter(Boolean).join(', ')
-  : x.app ? `행정, ${x.teacher} 선생님 제작` : `${x.grades.join('·')}학년 ${x.subject}, ${x.teacher} 선생님`;
+  : x.app ? (x.teacher ? `행정, ${x.teacher} 선생님 제작` : '행정') : `${x.grades.join('·')}학년 ${x.subject}, ${x.teacher} 선생님`;
 
 // 교과마다 색 하나. 카드 바탕, 필터 점, 상세 머리에 같이 쓴다.
 const COLORS = { '행정': '#c9d3e6', '국어': '#ff9079', '영어': '#7fb0ff', '수학': '#ffd452', '과학': '#62d2a8', '사회': '#c2a8ff',

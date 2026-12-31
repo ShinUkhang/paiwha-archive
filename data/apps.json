@@ -9,6 +9,15 @@
     "cover": "assets/covers/app-timetable.jpg"
   },
   {
+    "id": "app-timetable-maker",
+    "title": "신학기 시간표 작성기",
+    "teacher": "",
+    "group": "행정",
+    "summary": "교사별 배정표를 불러와 시간표를 자동으로 편성하고 한글·엑셀 파일로 내려받습니다.",
+    "url": "https://timetable-maker-bm8.pages.dev/",
+    "cover": "assets/covers/app-timetable-maker.jpg"
+  },
+  {
     "id": "app-auditorium",
     "title": "배화 강당 예약 어플",
     "teacher": "신욱항",
